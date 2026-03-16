@@ -1,0 +1,57 @@
+/* 화면 전체를 채우고 컨텐츠를 중앙 정렬하는 컨테이너 */
+.start-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #1e1e1e;
+}
+
+/* 페이드인 및 슬라이드 업 애니메이션이 적용된 박스 */
+.animation-box {
+  text-align: center;
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+/* 메인 타이틀 텍스트 스타일 */
+.main-title {
+  font-size: 3rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* 서브 타이틀 텍스트 스타일 */
+.sub-title {
+  font-size: 1.2rem;
+  color: #a0a0a0;
+  margin-bottom: 40px;
+}
+
+/* 시작하기 버튼 스타일 및 호버 트랜지션 */
+.start-button {
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #1e1e1e;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #4fa8c7;
+}
+
+/* 아래에서 위로 올라오며 투명도가 0에서 1로 변하는 키프레임 */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
